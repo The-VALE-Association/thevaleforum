@@ -235,8 +235,8 @@ Commission's logo download centre).
 
 That is the current 2021–2027 Erasmus+ emblem. The site previously carried
 *"Co-funded by the Erasmus+ Programme of the European Union"*, which is the retired
-2014–2020 lockup — it has been removed. The disclaimer wording is the standard EACEA
-text. The emblem sits on a white card because it must keep its own background to stay
+2014–2020 lockup — it has been removed. The disclaimer is the standard EU
+wording and names Bufdir, Norway's national agency for Erasmus+ Youth. The emblem sits on a white card because it must keep its own background to stay
 legible and compliant; it cannot be tinted into the page.
 
 ## Where the page departs from the grant application
